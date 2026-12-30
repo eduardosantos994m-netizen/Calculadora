@@ -22,7 +22,7 @@ Meu primeiro projeto pessoal: uma calculadora desenvolvida com HTML, CSS e JavaS
 
 ## Como executar
 
-1. Baixe ou clone este repositório.
+1. Baixe ou copie este repositório.
 2. Abra o arquivo `index.html` em um navegador.
 
 ## Observação
